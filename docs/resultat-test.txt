@@ -1,0 +1,422 @@
+1. Démarrage de la pile
+ Image postgres:15.10-alpine Pulling 
+ Image redis:7.4.1-alpine Pulling 
+ 7a9c68d97f92 Pulling fs layer 0B
+ 9986a736f7d3 Pulling fs layer 0B
+ 7ddc06f2850a Pulling fs layer 0B
+ 67b42411e55b Pulling fs layer 0B
+ d603912c15c4 Pulling fs layer 0B
+ 4f4fb700ef54 Pulling fs layer 0B
+ 99e5f0f82a8e Pulling fs layer 0B
+ 2b134de8fab6 Pulling fs layer 0B
+ 52f827f72350 Pulling fs layer 0B
+ 24c9d80daea6 Pulling fs layer 0B
+ 1796b0769dd6 Pulling fs layer 0B
+ 992b9109aeaa Pulling fs layer 0B
+ 009d48ac95fc Pulling fs layer 0B
+ 33e02de7f365 Pulling fs layer 0B
+ aec009dcd7b4 Pulling fs layer 0B
+ 4a9e86cf3f03 Pulling fs layer 0B
+ d9c31f786a65 Pulling fs layer 0B
+ 7e9293d9b015 Pulling fs layer 0B
+ d7d0e6790c6b Pulling fs layer 0B
+ 4f4fb700ef54 Already exists 0B
+ 2b134de8fab6 Download complete 0B
+ 992b9109aeaa Download complete 0B
+ 7ddc06f2850a Downloading 2.097MB
+ 7ddc06f2850a Downloading 5.243MB
+ 1796b0769dd6 Download complete 0B
+ d603912c15c4 Download complete 0B
+ d7d0e6790c6b Download complete 0B
+ aec009dcd7b4 Download complete 0B
+ 7ddc06f2850a Downloading 8.389MB
+ 67b42411e55b Download complete 0B
+ 99e5f0f82a8e Download complete 0B
+ 7a9c68d97f92 Download complete 0B
+ 7ddc06f2850a Downloading 8.389MB
+ 33e02de7f365 Download complete 0B
+ 32fe8eb260c3 Download complete 0B
+ 9986a736f7d3 Downloading 1.049MB
+ 7ddc06f2850a Downloading 11.53MB
+ d9c31f786a65 Download complete 0B
+ 009d48ac95fc Download complete 0B
+ 24c9d80daea6 Download complete 0B
+ 9986a736f7d3 Downloading 1.049MB
+ 7ddc06f2850a Downloading 13.63MB
+ 52f827f72350 Downloading 1.049MB
+ 7ddc06f2850a Download complete 0B
+ 9986a736f7d3 Downloading 1.651MB
+ 52f827f72350 Downloading 1.049MB
+ 5d3f89a7a622 Download complete 0B
+ 7e9293d9b015 Download complete 0B
+ 4a9e86cf3f03 Downloading 1.049MB
+ 52f827f72350 Downloading 1.049MB
+ c25c1b092c5e Download complete 0B
+ 9986a736f7d3 Downloading 2.097MB
+ 44c118c86f46 Download complete 0B
+ 4a9e86cf3f03 Downloading 2.097MB
+ 9986a736f7d3 Downloading 2.097MB
+ 52f827f72350 Downloading 1.049MB
+ 4a9e86cf3f03 Downloading 2.097MB
+ 9986a736f7d3 Downloading 2.097MB
+ 52f827f72350 Downloading 1.049MB
+ 4a9e86cf3f03 Downloading 4.194MB
+ 9986a736f7d3 Downloading 2.097MB
+ 52f827f72350 Downloading 2.097MB
+ 4a9e86cf3f03 Downloading 6.291MB
+ 9986a736f7d3 Downloading 3.146MB
+ 52f827f72350 Downloading 2.097MB
+ 4a9e86cf3f03 Downloading 9.437MB
+ 9986a736f7d3 Downloading 3.146MB
+ 52f827f72350 Downloading 2.097MB
+ 4a9e86cf3f03 Downloading 12.58MB
+ 9986a736f7d3 Downloading 3.146MB
+ 4a9e86cf3f03 Downloading 13.63MB
+ 52f827f72350 Downloading 2.097MB
+ 9986a736f7d3 Downloading 3.146MB
+ 4a9e86cf3f03 Downloading 14.68MB
+ 52f827f72350 Downloading 2.097MB
+ 52f827f72350 Downloading 2.097MB
+ 4a9e86cf3f03 Downloading 18.87MB
+ 9986a736f7d3 Download complete 0B
+ 2b134de8fab6 Pull complete 0B
+ 67b42411e55b Pull complete 0B
+ 99e5f0f82a8e Pull complete 0B
+ 7ddc06f2850a Extracting 1B
+ 9986a736f7d3 Pull complete 0B
+ 52f827f72350 Downloading 3.146MB
+ 4a9e86cf3f03 Downloading 22.02MB
+ 7ddc06f2850a Extracting 1B
+ 4f4fb700ef54 Pull complete 0B
+ d603912c15c4 Pull complete 0B
+ 7a9c68d97f92 Pull complete 0B
+ 7ddc06f2850a Pull complete 0B
+ Image redis:7.4.1-alpine Pulled 
+ 4a9e86cf3f03 Downloading 25.17MB
+ 52f827f72350 Downloading 3.146MB
+ 4a9e86cf3f03 Downloading 28.31MB
+ 52f827f72350 Downloading 3.146MB
+ 4a9e86cf3f03 Downloading 30.41MB
+ 52f827f72350 Download complete 0B
+ 52f827f72350 Extracting 1B
+ 4a9e86cf3f03 Downloading 33.55MB
+ 992b9109aeaa Pull complete 0B
+ d7d0e6790c6b Pull complete 0B
+ d9c31f786a65 Pull complete 0B
+ 7e9293d9b015 Pull complete 0B
+ 52f827f72350 Pull complete 0B
+ 4a9e86cf3f03 Downloading 34.6MB
+ 4a9e86cf3f03 Downloading 37.75MB
+ 4a9e86cf3f03 Downloading 40.89MB
+ 4a9e86cf3f03 Downloading 41.94MB
+ 4a9e86cf3f03 Downloading 44.04MB
+ 4a9e86cf3f03 Downloading 47.19MB
+ 4a9e86cf3f03 Downloading 49.28MB
+ 4a9e86cf3f03 Downloading 53.48MB
+ 4a9e86cf3f03 Downloading 54.53MB
+ 4a9e86cf3f03 Downloading 58.72MB
+ 4a9e86cf3f03 Downloading 62.91MB
+ 4a9e86cf3f03 Downloading 67.11MB
+ 4a9e86cf3f03 Downloading 67.11MB
+ 4a9e86cf3f03 Downloading 69.21MB
+ 4a9e86cf3f03 Downloading 70.25MB
+ 4a9e86cf3f03 Downloading 72.35MB
+ 4a9e86cf3f03 Downloading 73.4MB
+ 4a9e86cf3f03 Downloading 74.45MB
+ 4a9e86cf3f03 Downloading 74.45MB
+ 4a9e86cf3f03 Downloading 75.5MB
+ 4a9e86cf3f03 Downloading 79.69MB
+ 4a9e86cf3f03 Downloading 83.89MB
+ 4a9e86cf3f03 Downloading 87.03MB
+ 4a9e86cf3f03 Downloading 89.13MB
+ 4a9e86cf3f03 Downloading 89.78MB
+ 4a9e86cf3f03 Downloading 92.27MB
+ 4a9e86cf3f03 Downloading 95.42MB
+ 4a9e86cf3f03 Downloading 97.52MB
+ 4a9e86cf3f03 Download complete 0B
+ 4a9e86cf3f03 Extracting 1B
+ 4a9e86cf3f03 Extracting 1B
+ 4a9e86cf3f03 Extracting 1B
+ 4a9e86cf3f03 Extracting 1B
+ 4a9e86cf3f03 Extracting 1B
+ 4a9e86cf3f03 Extracting 1B
+ 4a9e86cf3f03 Extracting 1B
+ 1796b0769dd6 Pull complete 0B
+ 1796b0769dd6 Pull complete 0B
+ aec009dcd7b4 Pull complete 0B
+ 33e02de7f365 Pull complete 0B
+ 009d48ac95fc Pull complete 0B
+ 24c9d80daea6 Pull complete 0B
+ 4a9e86cf3f03 Pull complete 0B
+ Image postgres:15.10-alpine Pulled 
+ Image tp-novacart-proxy Building 
+ Image tp-novacart-app Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 1.04kB done
+#1 DONE 0.0s
+
+#2 [proxy internal] load build definition from Dockerfile
+#2 transferring dockerfile: 109B done
+#2 DONE 0.0s
+
+#3 [app internal] load build definition from Dockerfile
+#3 transferring dockerfile: 480B done
+#3 DONE 0.0s
+
+#4 [proxy internal] load metadata for docker.io/library/nginx:1.27.3-alpine
+#4 ...
+
+#5 [app internal] load metadata for docker.io/library/node:22.11.0-alpine3.20
+#5 DONE 1.2s
+
+#6 [app internal] load .dockerignore
+#6 transferring context: 78B done
+#6 DONE 0.0s
+
+#7 [app internal] load build context
+#7 transferring context: 41.55kB done
+#7 DONE 0.0s
+
+#4 [proxy internal] load metadata for docker.io/library/nginx:1.27.3-alpine
+#4 DONE 1.3s
+
+#8 [proxy internal] load .dockerignore
+#8 transferring context: 2B done
+#8 DONE 0.0s
+
+#9 [proxy internal] load build context
+#9 transferring context: 123B done
+#9 DONE 0.0s
+
+#10 [proxy 1/2] FROM docker.io/library/nginx:1.27.3-alpine@sha256:814a8e88df978ade80e584cc5b333144b9372a8e3c98872d07137dbf3b44d0e4
+#10 resolve docker.io/library/nginx:1.27.3-alpine@sha256:814a8e88df978ade80e584cc5b333144b9372a8e3c98872d07137dbf3b44d0e4 done
+#10 sha256:57520d670e0d8bc245b21cc19bba2075c8898a3c5e47df542f48fb322863279c 0B / 15.64MB 0.2s
+#10 sha256:876850e427bb633799d790f32738cc2577159ed8acef5a1b35cf81a2a3b6cf70 0B / 1.40kB 0.2s
+#10 sha256:57520d670e0d8bc245b21cc19bba2075c8898a3c5e47df542f48fb322863279c 3.15MB / 15.64MB 0.3s
+#10 sha256:876850e427bb633799d790f32738cc2577159ed8acef5a1b35cf81a2a3b6cf70 1.40kB / 1.40kB 0.2s done
+#10 sha256:685f57786a721fd2c076258ea2df427b5152f13ee322a6e17216b276397eba4a 0B / 1.21kB 0.2s
+#10 sha256:5d89794bca8fd43a9206b2a53125c3edc4c4a2fbd8d4e795421b61ac067aa02d 0B / 404B 0.2s
+#10 sha256:57520d670e0d8bc245b21cc19bba2075c8898a3c5e47df542f48fb322863279c 9.44MB / 15.64MB 0.6s
+#10 sha256:685f57786a721fd2c076258ea2df427b5152f13ee322a6e17216b276397eba4a 1.21kB / 1.21kB 0.3s done
+#10 sha256:5d89794bca8fd43a9206b2a53125c3edc4c4a2fbd8d4e795421b61ac067aa02d 404B / 404B 0.2s done
+#10 sha256:57520d670e0d8bc245b21cc19bba2075c8898a3c5e47df542f48fb322863279c 12.58MB / 15.64MB 0.8s
+#10 sha256:9b12d344c7bc2a044da5530d98159ef627a396ce731ec02e02b4779c4b37ef58 954B / 954B 0.2s done
+#10 sha256:bb6bc1d08cd9f3ef90a462e966930f90b203297392596a7810bd91f1fc8d736d 0B / 628B 0.2s
+#10 sha256:57520d670e0d8bc245b21cc19bba2075c8898a3c5e47df542f48fb322863279c 14.68MB / 15.64MB 0.9s
+#10 sha256:bb6bc1d08cd9f3ef90a462e966930f90b203297392596a7810bd91f1fc8d736d 628B / 628B 0.3s done
+#10 sha256:34f4f67366d7ed3eeecf4db9f420b1af3fcca7a5738bf972b1e99a6f1de30697 0B / 1.81MB 0.2s
+#10 sha256:57520d670e0d8bc245b21cc19bba2075c8898a3c5e47df542f48fb322863279c 15.64MB / 15.64MB 0.9s done
+#10 sha256:0152682790bba2052e0b7dc52872083c01ea53c598fe87e3fe3eab5f9d4228cb 0B / 4.09MB 0.3s
+#10 sha256:0152682790bba2052e0b7dc52872083c01ea53c598fe87e3fe3eab5f9d4228cb 4.09MB / 4.09MB 0.5s
+#10 sha256:34f4f67366d7ed3eeecf4db9f420b1af3fcca7a5738bf972b1e99a6f1de30697 1.81MB / 1.81MB 0.7s done
+#10 sha256:0152682790bba2052e0b7dc52872083c01ea53c598fe87e3fe3eab5f9d4228cb 4.09MB / 4.09MB 0.5s done
+#10 extracting sha256:0152682790bba2052e0b7dc52872083c01ea53c598fe87e3fe3eab5f9d4228cb 0.1s done
+#10 extracting sha256:34f4f67366d7ed3eeecf4db9f420b1af3fcca7a5738bf972b1e99a6f1de30697 0.0s done
+#10 extracting sha256:bb6bc1d08cd9f3ef90a462e966930f90b203297392596a7810bd91f1fc8d736d done
+#10 extracting sha256:9b12d344c7bc2a044da5530d98159ef627a396ce731ec02e02b4779c4b37ef58 done
+#10 extracting sha256:5d89794bca8fd43a9206b2a53125c3edc4c4a2fbd8d4e795421b61ac067aa02d done
+#10 extracting sha256:685f57786a721fd2c076258ea2df427b5152f13ee322a6e17216b276397eba4a done
+#10 extracting sha256:876850e427bb633799d790f32738cc2577159ed8acef5a1b35cf81a2a3b6cf70 done
+#10 extracting sha256:57520d670e0d8bc245b21cc19bba2075c8898a3c5e47df542f48fb322863279c
+#10 extracting sha256:57520d670e0d8bc245b21cc19bba2075c8898a3c5e47df542f48fb322863279c 0.1s done
+#10 DONE 1.6s
+
+#11 [app build 1/4] FROM docker.io/library/node:22.11.0-alpine3.20@sha256:b64ced2e7cd0a4816699fe308ce6e8a08ccba463c757c00c14cd372e3d2c763e
+#11 resolve docker.io/library/node:22.11.0-alpine3.20@sha256:b64ced2e7cd0a4816699fe308ce6e8a08ccba463c757c00c14cd372e3d2c763e 0.0s done
+#11 sha256:a89c6fd3d56df1b188c0a54087106249db62f9e315c2f94bb02683999eb9abf8 444B / 444B 0.1s done
+#11 sha256:862a86549f4d23e7a12ef04663bf9cac9461d74d02c3782e62251c90b3c84dc4 1.39MB / 1.39MB 0.3s done
+#11 sha256:5675372057efa11e37f5d747f494fea4d10c68d0610faa82223204ed26f40414 19.92MB / 48.60MB 1.8s
+#11 ...
+
+#12 [proxy 2/2] COPY nginx.conf /etc/nginx/conf.d/default.conf
+#12 DONE 0.2s
+
+#13 [proxy] exporting to image
+#13 exporting layers 0.0s done
+#13 exporting manifest sha256:18ceea3765d05ff2b596b0dc39dbe761efd54715ca870ae35e524680aa758bf7 done
+#13 exporting config sha256:88ad3473a8d75ae9233f08052862d6ecbf0c10116a66ad719b3c31517a36e012 done
+#13 exporting attestation manifest sha256:8da94fd61815f3662915003e384852a85e450c530389442af97cd150f75cc567 done
+#13 exporting manifest list sha256:d84d3c40b5abbe295cb07a4aec108d4ffcd9a5273b6cf35c80259557c81fe7c1 done
+#13 naming to docker.io/library/tp-novacart-proxy:latest done
+#13 unpacking to docker.io/library/tp-novacart-proxy:latest done
+#13 DONE 0.1s
+
+#14 [proxy] resolving provenance for metadata file
+#14 DONE 0.0s
+
+#11 [app build 1/4] FROM docker.io/library/node:22.11.0-alpine3.20@sha256:b64ced2e7cd0a4816699fe308ce6e8a08ccba463c757c00c14cd372e3d2c763e
+#11 sha256:5675372057efa11e37f5d747f494fea4d10c68d0610faa82223204ed26f40414 27.26MB / 48.60MB 2.1s
+#11 sha256:5675372057efa11e37f5d747f494fea4d10c68d0610faa82223204ed26f40414 32.51MB / 48.60MB 2.3s
+#11 sha256:5675372057efa11e37f5d747f494fea4d10c68d0610faa82223204ed26f40414 35.65MB / 48.60MB 2.4s
+#11 sha256:5675372057efa11e37f5d747f494fea4d10c68d0610faa82223204ed26f40414 40.89MB / 48.60MB 2.7s
+#11 sha256:5675372057efa11e37f5d747f494fea4d10c68d0610faa82223204ed26f40414 45.09MB / 48.60MB 2.9s
+#11 sha256:5675372057efa11e37f5d747f494fea4d10c68d0610faa82223204ed26f40414 48.60MB / 48.60MB 2.9s done
+#11 extracting sha256:5675372057efa11e37f5d747f494fea4d10c68d0610faa82223204ed26f40414
+#11 extracting sha256:5675372057efa11e37f5d747f494fea4d10c68d0610faa82223204ed26f40414 0.4s done
+#11 DONE 3.4s
+
+#11 [app build 1/4] FROM docker.io/library/node:22.11.0-alpine3.20@sha256:b64ced2e7cd0a4816699fe308ce6e8a08ccba463c757c00c14cd372e3d2c763e
+#11 extracting sha256:862a86549f4d23e7a12ef04663bf9cac9461d74d02c3782e62251c90b3c84dc4 0.0s done
+#11 extracting sha256:a89c6fd3d56df1b188c0a54087106249db62f9e315c2f94bb02683999eb9abf8 done
+#11 DONE 3.4s
+
+#15 [app build 2/4] WORKDIR /app
+#15 DONE 0.1s
+
+#16 [app build 3/4] COPY package.json package-lock.json ./
+#16 DONE 0.0s
+
+#17 [app build 4/4] RUN npm ci --omit=dev
+#17 1.305 
+#17 1.305 added 89 packages, and audited 90 packages in 1s
+#17 1.305 
+#17 1.305 31 packages are looking for funding
+#17 1.306   run `npm fund` for details
+#17 1.306 
+#17 1.306 found 0 vulnerabilities
+#17 1.306 npm notice
+#17 1.306 npm notice New major version of npm available! 10.9.0 -> 12.2.3
+#17 1.306 npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+#17 1.306 npm notice To update run: npm install -g npm@12.2.3
+#17 1.306 npm notice
+#17 DONE 1.3s
+
+#18 [app stage-1 3/4] COPY --from=build /app/node_modules ./node_modules
+#18 DONE 0.1s
+
+#19 [app stage-1 4/4] COPY src ./src
+#19 DONE 0.0s
+
+#20 [app] exporting to image
+#20 exporting layers 0.1s done
+#20 exporting manifest sha256:3fe7599876ffd5d0a49ec268360e3c247e344b5b227e2a5bef895f9f54d0ae88 done
+#20 exporting config sha256:2ccca0424b05aa4b9207224de0fb75428f340aea765e8a2a078daa5288a35898 done
+#20 exporting attestation manifest sha256:289171343ef60e26624cdd08293671bb3c37de084264c49ff05e4f14c801d84f done
+#20 exporting manifest list sha256:97a76251143b933fb6d6307ae6b33835e2def50becfc9ee0495f82c372a5bc18 done
+#20 naming to docker.io/library/tp-novacart-app:latest done
+#20 unpacking to docker.io/library/tp-novacart-app:latest 0.1s done
+#20 DONE 0.2s
+
+#21 [app] resolving provenance for metadata file
+#21 DONE 0.0s
+ Image tp-novacart-app Built 
+ Image tp-novacart-proxy Built 
+ Network tp-novacart_private Creating 
+ Network tp-novacart_private Created 
+ Network tp-novacart_public Creating 
+ Network tp-novacart_public Created 
+ Volume tp-novacart_db-data Creating 
+ Volume tp-novacart_db-data Created 
+ Container tp-novacart-cache-1 Creating 
+ Container tp-novacart-db-1 Creating 
+ Container tp-novacart-cache-1 Created 
+ Container tp-novacart-db-1 Created 
+ Container tp-novacart-app-1 Creating 
+ Container tp-novacart-app-1 Created 
+ Container tp-novacart-proxy-1 Creating 
+ Container tp-novacart-proxy-1 Created 
+ Container tp-novacart-cache-1 Starting 
+ Container tp-novacart-db-1 Starting 
+ Container tp-novacart-cache-1 Started 
+ Container tp-novacart-db-1 Started 
+ Container tp-novacart-cache-1 Waiting 
+ Container tp-novacart-db-1 Waiting 
+ Container tp-novacart-db-1 Healthy 
+ Container tp-novacart-cache-1 Healthy 
+ Container tp-novacart-app-1 Starting 
+ Container tp-novacart-app-1 Started 
+ Container tp-novacart-app-1 Waiting 
+ Container tp-novacart-app-1 Healthy 
+ Container tp-novacart-proxy-1 Starting 
+ Container tp-novacart-proxy-1 Started 
+ Container tp-novacart-cache-1 Waiting 
+ Container tp-novacart-proxy-1 Waiting 
+ Container tp-novacart-app-1 Waiting 
+ Container tp-novacart-db-1 Waiting 
+ Container tp-novacart-cache-1 Healthy 
+ Container tp-novacart-db-1 Healthy 
+ Container tp-novacart-app-1 Healthy 
+ Container tp-novacart-proxy-1 Healthy 
+2. Route /health
+{"status":"ok"}
+3. Écriture dans la base
+{"base":1,"cache":1}
+Lignes avant : 0, après : 1
+4. Persistance : suppression puis recréation des conteneurs
+ Container tp-novacart-proxy-1 Stopping 
+ Container tp-novacart-proxy-1 Stopped 
+ Container tp-novacart-proxy-1 Removing 
+ Container tp-novacart-proxy-1 Removed 
+ Container tp-novacart-app-1 Stopping 
+ Container tp-novacart-app-1 Stopped 
+ Container tp-novacart-app-1 Removing 
+ Container tp-novacart-app-1 Removed 
+ Container tp-novacart-db-1 Stopping 
+ Container tp-novacart-cache-1 Stopping 
+ Container tp-novacart-db-1 Stopped 
+ Container tp-novacart-db-1 Removing 
+ Container tp-novacart-db-1 Removed 
+ Container tp-novacart-cache-1 Stopped 
+ Container tp-novacart-cache-1 Removing 
+ Container tp-novacart-cache-1 Removed 
+ Network tp-novacart_public Removing 
+ Network tp-novacart_private Removing 
+ Network tp-novacart_public Removed 
+ Network tp-novacart_private Removed 
+ Network tp-novacart_private Creating 
+ Network tp-novacart_private Created 
+ Network tp-novacart_public Creating 
+ Network tp-novacart_public Created 
+ Container tp-novacart-db-1 Creating 
+ Container tp-novacart-cache-1 Creating 
+ Container tp-novacart-cache-1 Created 
+ Container tp-novacart-db-1 Created 
+ Container tp-novacart-app-1 Creating 
+ Container tp-novacart-app-1 Created 
+ Container tp-novacart-proxy-1 Creating 
+ Container tp-novacart-proxy-1 Created 
+ Container tp-novacart-cache-1 Starting 
+ Container tp-novacart-db-1 Starting 
+ Container tp-novacart-db-1 Started 
+ Container tp-novacart-cache-1 Started 
+ Container tp-novacart-cache-1 Waiting 
+ Container tp-novacart-db-1 Waiting 
+ Container tp-novacart-cache-1 Healthy 
+ Container tp-novacart-db-1 Healthy 
+ Container tp-novacart-app-1 Starting 
+ Container tp-novacart-app-1 Started 
+ Container tp-novacart-app-1 Waiting 
+ Container tp-novacart-app-1 Healthy 
+ Container tp-novacart-proxy-1 Starting 
+ Container tp-novacart-proxy-1 Started 
+ Container tp-novacart-proxy-1 Waiting 
+ Container tp-novacart-app-1 Waiting 
+ Container tp-novacart-db-1 Waiting 
+ Container tp-novacart-cache-1 Waiting 
+ Container tp-novacart-app-1 Healthy 
+ Container tp-novacart-cache-1 Healthy 
+ Container tp-novacart-db-1 Healthy 
+ Container tp-novacart-proxy-1 Healthy 
+Lignes après recréation : 1
+5. Arrêt de la pile
+ Container tp-novacart-proxy-1 Stopping 
+ Container tp-novacart-proxy-1 Stopped 
+ Container tp-novacart-proxy-1 Removing 
+ Container tp-novacart-proxy-1 Removed 
+ Container tp-novacart-app-1 Stopping 
+ Container tp-novacart-app-1 Stopped 
+ Container tp-novacart-app-1 Removing 
+ Container tp-novacart-app-1 Removed 
+ Container tp-novacart-db-1 Stopping 
+ Container tp-novacart-cache-1 Stopping 
+ Container tp-novacart-db-1 Stopped 
+ Container tp-novacart-db-1 Removing 
+ Container tp-novacart-db-1 Removed 
+ Container tp-novacart-cache-1 Stopped 
+ Container tp-novacart-cache-1 Removing 
+ Container tp-novacart-cache-1 Removed 
+ Network tp-novacart_public Removing 
+ Network tp-novacart_private Removing 
+ Network tp-novacart_private Removed 
+ Network tp-novacart_public Removed 
+TESTS OK
